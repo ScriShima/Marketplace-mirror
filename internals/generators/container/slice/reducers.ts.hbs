@@ -1,0 +1,21 @@
+/*
+ *
+ *  reducer
+ *
+ */
+
+import { PayloadAction } from '@reduxjs/toolkit';
+import { {{pascalCase containerName}}State } from './types';
+
+export const initialState: {{pascalCase containerName}}State = {
+  // loading: false,
+};
+
+export default {
+  default: (
+    state: {{pascalCase containerName}}State,
+    action: PayloadAction<any>,
+  ) => {
+    // state.default = true;
+  },
+};

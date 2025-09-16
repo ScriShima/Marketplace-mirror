@@ -1,0 +1,6 @@
+export function*
+{{apiActionName}}Function({ payload }: AnyAction) { try { const { data: response
+} = yield call(async () => { return await request.runAction(
+{{constantCase apiActionName}}_API, payload, ); }); yield put( actions.{{apiActionName}}Success(),
+); } catch (error) { console.log(error); yield put(actions.{{apiActionName}}Error(error));
+} } export default function* Saga() {

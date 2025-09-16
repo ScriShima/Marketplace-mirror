@@ -1,0 +1,2 @@
+/** UNSAFE_DELETE_API_ENDPOINTS_TEMPLATE */
+export const DEFAULT_API = 'default';

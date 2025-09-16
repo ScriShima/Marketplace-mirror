@@ -1,0 +1,2 @@
+/** UNSAFE_DELETE_API_ENDPOINTS_TEMPLATE */
+export const GET_STAFF_LIST_API = 'get_staffs';

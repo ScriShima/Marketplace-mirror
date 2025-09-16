@@ -1,0 +1,138 @@
+diff --git a/node_modules/react-native-phone-code-select/CountryListItem.js b/node_modules/react-native-phone-code-select/CountryListItem.js
+index 49849c3..17b3815 100644
+--- a/node_modules/react-native-phone-code-select/CountryListItem.js
++++ b/node_modules/react-native-phone-code-select/CountryListItem.js
+@@ -2,14 +2,15 @@ import React from "react";
+ import { View, Text, StyleSheet, TouchableOpacity } from "react-native";
+ 
+ const CountryListItem = props => {
++  const textColor = props.color
+   return (
+-    <TouchableOpacity onPress={props.onPress} activeOpacity={0.5}>
++    <TouchableOpacity onPress={props.onPress} activeOpacity={1}>
+       <View style={styles.view}>
+         <Text style={styles.flag}>{props.flag}</Text>
+-        <Text numberOfLines={1} style={styles.name}>
++        <Text numberOfLines={1} style={[styles.name, {color:textColor }]}>
+           {props.name}
+         </Text>
+-        <Text numberOfLines={1} style={styles.code}>
++        <Text numberOfLines={1} style={[styles.code, {color:textColor }]}>
+           {props.code}
+         </Text>
+       </View>
+@@ -20,24 +21,26 @@ const styles = StyleSheet.create({
+   view: {
+     width: "100%",
+     flexDirection: "row",
+-    height: 45,
++    height: 35,
+     alignItems: "center",
+     borderBottomColor: "#c4c4c4",
+     borderBottomWidth: 1
+   },
+   flag: {
+     flex: 0.7,
+-    fontSize: 32
++    fontSize: 26,
++    color:'black'
+   },
+   name: {
+     flex: 3,
+-    fontSize: 18,
++    fontSize: 14,
+     letterSpacing: 1,
+-    fontWeight: "600"
++    fontWeight: "600",
++    color:'black'
+   },
+   code: {
+     flex: 1.1,
+-    fontSize: 20,
++    fontSize: 16,
+     letterSpacing: 1,
+ 
+     fontWeight: "600",
+diff --git a/node_modules/react-native-phone-code-select/index.js b/node_modules/react-native-phone-code-select/index.js
+index eff8ad8..eb8ca8d 100644
+--- a/node_modules/react-native-phone-code-select/index.js
++++ b/node_modules/react-native-phone-code-select/index.js
+@@ -13,10 +13,15 @@ import CountryListItem from "./CountryListItem";
+ import DoneButton from "./DoneButton";
+ 
+ const RNPhoneCodeModal = (props) => {
++  const defaultSortFunction = (item)=>item
++  const sortFunction = props.sortFunction || defaultSortFunction
++  const textColor = props.textColor
++
+   const [input, setInput] = useState(null);
+-  const [countryList, setCountryList] = useState(CountryPhoneCodes);
++  const [countryList, setCountryList] = useState(CountryPhoneCodes.sort(sortFunction));
+   const [loading, setLoading] = useState(false);
+ 
++
+   useEffect(() => {
+     search();
+   }, [input]);
+@@ -25,7 +30,7 @@ const RNPhoneCodeModal = (props) => {
+     if (input == null) {
+       return;
+     }
+-    setCountryList(CountryPhoneCodes.filter(filterArray));
++    setCountryList(CountryPhoneCodes.filter(filterArray).sort(sortFunction));
+     setLoading(false);
+   };
+ 
+@@ -44,10 +49,10 @@ const RNPhoneCodeModal = (props) => {
+   return (
+     <Modal animationType="slide" transparent={true} visible={props.visible}>
+       <SafeAreaView
+-        style={{ backgroundColor: "white", height: "100%", width: "100%" }}
++        style={{backgroundColor: props.backgroundColor || "white", height: "100%", width: "100%" }}
+       >
+         <View style={styles.background}>
+-          <View style={styles.container}>
++          <View style={[styles.container, {backgroundColor:props.backgroundColor||"white"}]}>
+             <TextInput
+               numberOfLines={1}
+               returnKeyType="done"
+@@ -60,7 +65,7 @@ const RNPhoneCodeModal = (props) => {
+               placeholderTextColor="#93a3ab"
+               style={{
+                 ...styles.input,
+-                ...{ borderColor: props.secondaryColor },
++                ...{ borderColor: props.secondaryColor, color:textColor},
+               }}
+             />
+             {loading ? (
+@@ -77,6 +82,7 @@ const RNPhoneCodeModal = (props) => {
+                   item = item.item;
+                   return (
+                     <CountryListItem
++                      color={textColor}
+                       onPress={() => {
+                         props.onDismiss();
+                         props.onCountryPress(item);
+@@ -112,20 +118,14 @@ const styles = StyleSheet.create({
+     alignItems: "center",
+   },
+   container: {
+-    backgroundColor: "white",
+     height: "100%",
+     width: "100%",
+     alignItems: "center",
+   },
+   input: {
+-    color: "#93a3ab",
+-    height: 50,
+-    fontSize: 22,
++    height: 30,
++    fontSize: 16,
+     marginTop: 5,
+-    marginBottom: 5,
+-    paddingLeft: 5,
+-    width: "80%",
+-    borderBottomWidth: 3,
+   },
+   flatList: {
+     flex: 1,

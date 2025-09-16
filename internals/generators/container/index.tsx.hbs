@@ -1,0 +1,18 @@
+import React, { useEffect } from 'react';
+import { useDispatch, useSelector } from 'react-redux';
+import { use{{pascalCase containerName}}Slice } from './slice';
+
+const {{pascalCase containerName}}Container: React.FC<I{{pascalCase containerName}}ContainerProps> = (props) => {
+  const { actions, selectors } = use{{pascalCase containerName}}Slice();
+  const dispatch = useDispatch();
+
+  useEffect(() => {
+
+  }, []);
+
+  return (
+    <></>
+  );
+};
+export interface I{{pascalCase containerName}}ContainerProps {}
+export default {{pascalCase containerName}}Container;

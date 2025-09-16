@@ -1,0 +1,30 @@
+diff --git a/node_modules/react-native-calendars/src/calendar/index.js b/node_modules/react-native-calendars/src/calendar/index.js
+index 098971c..37c0bdb 100644
+--- a/node_modules/react-native-calendars/src/calendar/index.js
++++ b/node_modules/react-native-calendars/src/calendar/index.js
+@@ -179,14 +179,14 @@ class Calendar extends Component {
+     }
+     renderMonth() {
+         const { currentMonth } = this.state;
+-        const { firstDay, showSixWeeks, hideExtraDays } = this.props;
++        const { firstDay, showSixWeeks, hideExtraDays, monthStyle } = this.props;
+         const shouldShowSixWeeks = showSixWeeks && !hideExtraDays;
+         const days = page(currentMonth, firstDay, shouldShowSixWeeks);
+         const weeks = [];
+         while (days.length) {
+             weeks.push(this.renderWeek(days.splice(0, 7), weeks.length));
+         }
+-        return <View style={this.style.monthView}>{weeks}</View>;
++        return <View style={[this.style.monthView, monthStyle]}>{weeks}</View>;
+     }
+     renderHeader() {
+         const { customHeader, headerStyle, displayLoadingIndicator, markedDates, testID } = this.props;
+@@ -208,7 +208,7 @@ class Calendar extends Component {
+         const GestureComponent = enableSwipeMonths ? GestureRecognizer : View;
+         const gestureProps = enableSwipeMonths ? this.swipeProps : undefined;
+         return (<GestureComponent {...gestureProps}>
+-        <View style={[this.style.container, style]} accessibilityElementsHidden={this.props.accessibilityElementsHidden} // iOS
++        <View style={[this.style.container, style,]} accessibilityElementsHidden={this.props.accessibilityElementsHidden} // iOS
+          importantForAccessibility={this.props.importantForAccessibility} // Android
+         >
+           {this.renderHeader()}

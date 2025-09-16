@@ -1,0 +1,35 @@
+POST https://fcm.googleapis.com/v1/projects/cs-bk-cs/messages:send HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer ya29.c.b0AXv0zTOwOje0SyOHHpcPmoCQ8UGCyNZsCFNbVBBk56_w0y75H0dfkrpCyZSeLt625m3QEerTX23vHxmvQtCICYrY9KZj00HV8wG3PoMqSaEeHmZdDDibl1AF_peIyVwR-I0KQWvV-E2XzGMoxnEVRHLbPUyi85x5XX9H7vMv8Q7HQg0nIJVlFiO6dqzII5Cj6KTji7DAHDBCO0Wmo4-jmIhwKjKgro4
+
+{
+   "message":{
+      "token":"fUXZcmlqQ3-Ez_kIaHEZZD:APA91bFbWkLYKmE2rc68kuDheudW-EZJb1H7w8HBwxVug3QSncUIyb1zieIUTWTnD445XQv9xjrEMaAjdMNKNQQSSzBQo8SIj39QPKNM_SOSw5VL6DJ2dYASBckMlF61Rr_l109Zgm0W",
+      "data":{
+         "time":"19:00:00"
+      },
+      "notification":{
+        "body":"This is an FCM notification message!",
+        "title":"FCM Message"
+      }
+   }
+}
+
+###
+
+POST https://fcm.googleapis.com/v1/projects/cs-bk-cs/messages:send HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer ya29.c.b0AXv0zTOwOje0SyOHHpcPmoCQ8UGCyNZsCFNbVBBk56_w0y75H0dfkrpCyZSeLt625m3QEerTX23vHxmvQtCICYrY9KZj00HV8wG3PoMqSaEeHmZdDDibl1AF_peIyVwR-I0KQWvV-E2XzGMoxnEVRHLbPUyi85x5XX9H7vMv8Q7HQg0nIJVlFiO6dqzII5Cj6KTji7DAHDBCO0Wmo4-jmIhwKjKgro4
+
+{
+   "message":{
+      "token":"fUXZcmlqQ3-Ez_kIaHEZZD:APA91bFbWkLYKmE2rc68kuDheudW-EZJb1H7w8HBwxVug3QSncUIyb1zieIUTWTnD445XQv9xjrEMaAjdMNKNQQSSzBQo8SIj39QPKNM_SOSw5VL6DJ2dYASBckMlF61Rr_l109Zgm0W",
+      "data":{
+         "clear":"true"
+      },
+      "notification":{
+        "body":"This is an FCM notification message!",
+        "title":"FCM Message"
+      }
+   }
+}

@@ -1,0 +1,22 @@
+import React from 'react';
+import { View, Text, TouchableOpacity } from 'react-native';
+import useTheme from 'hooks/useTheme';
+import { makeStyleSheet } from 'theme/makeStyleSheet';
+
+const {{pascalCase componentName}}: React.FC<I{{pascalCase componentName}}Props> = ({}) => {
+  const theme = useTheme();
+  const styles = makeStyles();
+  return (
+    <>
+      <View>
+        <Text>{{componentName}}</Text>
+      </View>
+    </>
+  );
+};
+
+const makeStyles = makeStyleSheet((theme) => ({
+  container: {},
+}));
+export interface I{{pascalCase componentName}}Props {}
+export default {{pascalCase componentName}};

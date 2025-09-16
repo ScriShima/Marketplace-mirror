@@ -1,0 +1,119 @@
+{
+  "images": [
+    {
+      "filename": "Icon-Small-40.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "2x",
+      "size": "20x20"
+    },
+    {
+      "filename": "Icon-Notification@3x.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "3x",
+      "size": "20x20"
+    },
+    {
+      "filename": "Icon-Small@2x.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "2x",
+      "size": "29x29"
+    },
+    {
+      "filename": "Icon-Small@3x.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "3x",
+      "size": "29x29"
+    },
+    {
+      "filename": "1024x1024_2_76x76.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "2x",
+      "size": "38x38"
+    },
+    {
+      "filename": "1024x1024_3_114x114.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "3x",
+      "size": "38x38"
+    },
+    {
+      "filename": "Icon-Small-40@2x.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "2x",
+      "size": "40x40"
+    },
+    {
+      "filename": "Icon-60@2x.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "3x",
+      "size": "40x40"
+    },
+    {
+      "filename": "Icon-60@2x-1.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "2x",
+      "size": "60x60"
+    },
+    {
+      "filename": "Icon-60@3x.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "3x",
+      "size": "60x60"
+    },
+    {
+      "filename": "1024x1024_4_128x128.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "2x",
+      "size": "64x64"
+    },
+    {
+      "filename": "1024x1024_5_192x192.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "3x",
+      "size": "64x64"
+    },
+    {
+      "filename": "1024x1024_6_136x136.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "2x",
+      "size": "68x68"
+    },
+    {
+      "filename": "1024x1024_1_152x152.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "2x",
+      "size": "76x76"
+    },
+    {
+      "filename": "1024x1024_167x167.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "scale": "2x",
+      "size": "83.5x83.5"
+    },
+    {
+      "filename": "1024x1024.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "size": "1024x1024"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
